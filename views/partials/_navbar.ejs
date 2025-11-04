@@ -1,0 +1,11 @@
+<nav>
+    <% if(user){ %>
+            <p>Welcome to the app, <%= user.username %></p>
+            <a href="/tasks">My Tasks</a> | 
+            <a href="/auth/sign-out">Sign Out</a>
+    <% } else { %>
+            <p>Welcome to the app Guest</p>
+            <a href="/auth/sign-up">Sign Up</a> | 
+            <a href="/auth/sign-in">Sign In</a>
+    <% } %>
+</nav>
